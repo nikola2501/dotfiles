@@ -1,24 +1,39 @@
-# theme = tokyonight
-theme = kanagawabones
-# font-family = GohuFont uni14 Nerd Font Propo
-# font-family = Menlo
-font-family = Monaco
+# Font
+# font-family = Monaco
+font-family = Hack Nerd Font Mono
 font-size = 24
+font-thicken
 font-feature = -liga
 
-cursor-invert-fg-bg = true
+# Theme
+theme = Monokai Pro Spectrum
+cursor-color = #FF7700
+background = #11100F
+window-theme = dark
+bold-is-bright = true
 selection-invert-fg-bg = true
 
-copy-on-select = true
+# MacOS GUI
+macos-titlebar-style = transparent
+macos-window-buttons = hidden
+macos-titlebar-proxy-icon = hidden
+title = " "
 
+# Shaders
+custom-shader = shaders/cursor_warp.glsl
+custom-shader = shaders/ripple_cursor.glsl
+
+# Clipboard
+copy-on-select = true
+clipboard-read = allow
+clipboard-write = allow
+clipboard-paste-protection = false
+
+# Keybinds
 keybind = super+c=copy_to_clipboard
 keybind = super+v=paste_from_clipboard
 keybind = super+s=paste_from_selection
-
-clipboard-read = allow
-clipboard-write = allow
-copy-on-select = true
-clipboard-paste-protection = false
-window-theme = dark
-bold-is-bright = true
 keybind = shift+enter=text:\n
+
+# Misc
+window-save-state = always
