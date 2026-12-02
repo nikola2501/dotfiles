@@ -4,6 +4,7 @@ Config for Linux and macOS. One installer per tool:
 
 | script | sets up |
 |---|---|
+| `install-ghostty.sh` | Ghostty config, the cursor shaders, Hack Nerd Font (macOS) |
 | `install-helix.sh` | Helix config, themes, the `hx-*` scripts, the `h` alias |
 | `install-sublime.sh` | Sublime Text's `User/` config and package list |
 | `install-tmux.sh` | `~/.tmux.conf`, tpm and the tmux plugins, the `tmux-keys` cheatsheet |
