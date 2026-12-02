@@ -7,7 +7,7 @@ font-feature = -liga
 
 # Theme
 theme = Monokai Pro Spectrum
-cursor-color = #FF7700
+cursor-color = #00FFFF
 background = #11100F
 window-theme = dark
 bold-is-bright = true
