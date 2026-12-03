@@ -20,7 +20,6 @@ selection-invert-fg-bg = true
 macos-titlebar-style = transparent
 macos-window-buttons = hidden
 macos-titlebar-proxy-icon = hidden
-title = " "
 
 # Shaders
 custom-shader = shaders/cursor_warp.glsl
