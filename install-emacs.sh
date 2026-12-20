@@ -8,7 +8,7 @@
 #   ./install-emacs.sh --force      replace differing files without asking
 #
 # Your ~/.zshrc is never replaced. The installer only appends one small marked
-# block to it (aliases + EDITOR + COLORTERM) and rewrites just that block on
+# block to it (aliases + COLORTERM) and rewrites just that block on
 # re-runs. The config files are symlinked; anything real already in the way is
 # backed up first, never overwritten.
 #
@@ -216,8 +216,6 @@ zsh_block() {
 export COLORTERM=truecolor
 alias e='emacs -nw'                  # standalone instance, no daemon
 alias ec='emacsclient -t -a ""'      # terminal frame on the daemon
-export EDITOR='emacsclient -t -a ""'
-export VISUAL="$EDITOR"
 if [[ "$OSTYPE" == darwin* ]]; then
   alias emacs-restart='launchctl kickstart -k "gui/$(id -u)/gnu.emacs.daemon"'
 else
